@@ -1,0 +1,137 @@
+{
+    "key": "group_665f8a1b2c3d4",
+    "title": "Page Content Settings",
+    "fields": [
+        {
+            "key": "field_665f8a1b3e4f5",
+            "label": "Page Subtitle",
+            "name": "page_subtitle",
+            "type": "textarea",
+            "instructions": "The subtitle displayed in the page header, below the main title.",
+            "rows": 3
+        },
+        {
+            "key": "field_665f8a1b4a5b6",
+            "label": "Booking Widget Code",
+            "name": "booking_widget_code",
+            "type": "textarea",
+            "instructions": "Paste the full embed code from your booking service (e.g., Square Appointments).",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_665f8a1b_template",
+                        "operator": "==",
+                        "value": "page-booking.php"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "100"
+            }
+        },
+        {
+            "key": "field_665f8a1b5c6d7",
+            "label": "Phone Number",
+            "name": "phone_number",
+            "type": "text",
+            "instructions": "Enter the phone number for booking inquiries.",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_665f8a1b_template",
+                        "operator": "==",
+                        "value": "page-booking.php"
+                    }
+                ]
+            ],
+            "placeholder": "(555) 123-4567"
+        },
+        {
+            "key": "field_665f8a1b6d7e8",
+            "label": "Business Hours",
+            "name": "business_hours",
+            "type": "textarea",
+            "instructions": "Enter the business hours for phone bookings. One line per entry.",
+            "rows": 3,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_665f8a1b_template",
+                        "operator": "==",
+                        "value": "page-booking.php"
+                    }
+                ]
+            ],
+            "default_value": "Monday - Friday: 9:00 AM - 6:00 PM\nSaturday: 9:00 AM - 4:00 PM"
+        },
+        {
+            "key": "field_665f8a1b7e8f9",
+            "label": "Gallery Images",
+            "name": "gallery_images",
+            "type": "gallery",
+            "instructions": "Upload images for the gallery. For each image, go to the Media Library and add a 'Category' custom field ('eyebrows', 'eyeliner', or 'lips') to enable filtering.",
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_665f8a1b_template",
+                        "operator": "==",
+                        "value": "page-gallery.php"
+                    }
+                ]
+            ]
+        },
+        {
+            "key": "field_665f8a1b_template",
+            "label": "Page Template",
+            "name": "page_template_field",
+            "type": "text",
+            "instructions": "This is a helper field for conditional logic.",
+            "wrapper": {
+                "class": "acf-hidden"
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-booking.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-gallery.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-services.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Settings for custom page templates like Services, Gallery, and Booking."
+}
+
+```
+
+**Action for you:**
+1.  **Delete** the old, incomplete field group file: `c/Users/Thedo/Downloads/CreativeMicroInc_fixed/Creative Micro Inc/group_665a1c3e722e1.json`.
+2.  Go to **Custom Fields > Tools** in your WordPress admin and import the new `group_page_content.json` file.
+
+### 3. Reworking the Booking Page
+
+Now I'll update `page-booking.php` to use these new fields and remove the hardcoded fallbacks. This makes your template cleaner and ensures it pulls content directly from the WordPress editor.
+
+```diff

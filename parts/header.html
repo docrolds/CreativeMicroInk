@@ -1,0 +1,383 @@
+<!-- Site Header -->
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"margin":{"top":"0","bottom":"0"}},"position":{"type":"sticky","top":"0px"}},"backgroundColor":"white","className":"site-header-container"} -->
+<div class="wp-block-group alignfull site-header-container has-white-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0">
+
+    <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"1rem","bottom":"1rem","left":"2rem","right":"2rem"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"},"className":"main-header"} -->
+    <div class="wp-block-group alignfull main-header" style="padding-top:1rem;padding-right:2rem;padding-bottom:1rem;padding-left:2rem">
+
+        <!-- Logo + Title -->
+        <!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem"}},"layout":{"type":"flex","flexWrap":"nowrap"},"className":"site-branding"} -->
+        <div class="wp-block-group site-branding">
+            <!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","className":"site-logo"} -->
+            <figure class="wp-block-image size-full site-logo">
+                <img src="https://creativemicroink.com/wp-content/uploads/2025/11/cropped-IMG_1609.jpg" alt="Creative Micro Ink" style="width:40px;height:40px"/>
+            </figure>
+            <!-- /wp:image -->
+
+            <!-- wp:site-title {"level":0,"fontSize":"medium"} /-->
+        </div>
+        <!-- /wp:group -->
+
+        <!-- Navigation -->
+        <!-- wp:navigation {"overlayMenu":"never","layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"blockGap":"1.5rem"}},"fontSize":"small","className":"main-nav"} -->
+            <!-- wp:navigation-link {"label":"Home","url":"/","kind":"custom"} /-->
+            <!-- wp:navigation-link {"label":"Services","url":"/services","kind":"custom"} /-->
+            <!-- wp:navigation-link {"label":"Gallery","url":"/gallery","kind":"custom"} /-->
+            <!-- wp:navigation-link {"label":"About","url":"/about","kind":"custom"} /-->
+            <!-- wp:navigation-link {"label":"Contact","url":"/contact","kind":"custom"} /-->
+        <!-- /wp:navigation -->
+
+        <!-- Contact + CTA -->
+        <!-- wp:group {"style":{"spacing":{"blockGap":"1rem"}},"layout":{"type":"flex","flexWrap":"nowrap"},"className":"header-actions"} -->
+        <div class="wp-block-group header-actions">
+
+            <!-- Phone -->
+            <!-- wp:paragraph {"fontSize":"small","className":"header-phone"} -->
+            <p class="header-phone has-small-font-size"><a href="tel:7189545525" style="text-decoration:none;color:#666;">(718) 954-5525</a></p>
+            <!-- /wp:paragraph -->
+
+            <!-- Book Button -->
+            <!-- wp:buttons -->
+            <div class="wp-block-buttons">
+                <!-- wp:button {"backgroundColor":"accent-rose","fontSize":"small","className":"header-book-btn"} -->
+                <div class="wp-block-button has-custom-font-size header-book-btn has-small-font-size">
+                    <a class="wp-block-button__link has-accent-rose-background-color has-background wp-element-button" href="/booking">Book Now</a>
+                </div>
+                <!-- /wp:button -->
+            </div>
+            <!-- /wp:buttons -->
+
+            <!-- Mobile Toggle -->
+            <!-- wp:html -->
+            <button class="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <!-- /wp:html -->
+
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:group -->
+
+</div>
+<!-- /wp:group -->
+
+<!-- Mobile Menu -->
+<!-- wp:group {"className":"mobile-menu"} -->
+<div class="wp-block-group mobile-menu">
+    <!-- wp:navigation {"overlayMenu":"never","layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"1rem"}}} -->
+        <!-- wp:navigation-link {"label":"Home","url":"/","kind":"custom"} /-->
+        <!-- wp:navigation-link {"label":"Services","url":"/services","kind":"custom"} /-->
+        <!-- wp:navigation-link {"label":"Gallery","url":"/gallery","kind":"custom"} /-->
+        <!-- wp:navigation-link {"label":"About","url":"/about","kind":"custom"} /-->
+        <!-- wp:navigation-link {"label":"Contact","url":"/contact","kind":"custom"} /-->
+    <!-- /wp:navigation -->
+</div>
+<!-- /wp:group -->
+
+<style>
+/* ===========================================
+   HEADER - COMPLETE OVERRIDE STYLES
+   =========================================== */
+
+/* Container - Full width and sticky */
+.site-header-container {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 999 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08) !important;
+}
+
+/* Main header inner */
+.main-header {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap: 2rem !important;
+}
+
+/* === LOGO & BRANDING === */
+.site-branding {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.75rem !important;
+    flex-shrink: 0 !important;
+}
+
+/* Logo image - FORCE 40px */
+.site-logo,
+.site-logo figure,
+.site-logo .wp-block-image {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+.site-logo img {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* Site title - FORCE small size */
+.site-branding .wp-block-site-title,
+.site-branding .wp-block-site-title h1,
+.site-branding .wp-block-site-title p {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+}
+
+.site-branding .wp-block-site-title a {
+    color: #2D2D2D !important;
+    text-decoration: none !important;
+    font-size: 1.1rem !important;
+    white-space: nowrap !important;
+}
+
+.site-branding .wp-block-site-title a:hover {
+    color: #D4A574 !important;
+}
+
+/* === NAVIGATION === */
+.main-nav {
+    flex: 1 !important;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+.main-nav .wp-block-navigation__container,
+.main-nav .wp-block-navigation__responsive-container,
+.main-nav .wp-block-navigation__responsive-container-content,
+.main-nav ul {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 1.5rem !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.main-nav li {
+    margin: 0 !important;
+    padding: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+.main-nav a {
+    color: #2D2D2D !important;
+    text-decoration: none !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    white-space: nowrap !important;
+    padding: 0.5rem 0 !important;
+    transition: color 0.2s !important;
+}
+
+.main-nav a:hover {
+    color: #D4A574 !important;
+}
+
+/* === HEADER ACTIONS === */
+.header-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 1rem !important;
+    flex-shrink: 0 !important;
+}
+
+.header-phone {
+    margin: 0 !important;
+    font-size: 0.9rem !important;
+    white-space: nowrap !important;
+}
+
+.header-phone a {
+    color: #666 !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+}
+
+.header-phone a:hover {
+    color: #D4A574 !important;
+}
+
+.header-book-btn .wp-block-button__link {
+    padding: 0.5rem 1.25rem !important;
+    font-size: 0.875rem !important;
+    border-radius: 8px !important;
+}
+
+/* === MOBILE TOGGLE === */
+.mobile-toggle {
+    display: none !important;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.mobile-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #2D2D2D;
+    transition: 0.3s;
+}
+
+.mobile-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.mobile-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* === MOBILE MENU === */
+.mobile-menu {
+    display: none !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(255,255,255,0.98);
+    z-index: 998;
+    padding: 5rem 2rem 2rem;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.mobile-menu.active {
+    display: block !important;
+    opacity: 1;
+    pointer-events: all;
+}
+
+.mobile-menu .wp-block-navigation__container,
+.mobile-menu ul {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 1.5rem !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.mobile-menu a {
+    font-size: 1.25rem !important;
+    color: #2D2D2D !important;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+    .header-phone {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        padding: 1rem !important;
+        gap: 1rem !important;
+    }
+
+    .site-branding .wp-block-site-title,
+    .site-branding .wp-block-site-title a {
+        font-size: 1rem !important;
+    }
+
+    .site-logo,
+    .site-logo img {
+        width: 32px !important;
+        height: 32px !important;
+        max-width: 32px !important;
+        max-height: 32px !important;
+        min-width: 32px !important;
+        min-height: 32px !important;
+    }
+
+    .main-nav {
+        display: none !important;
+    }
+
+    .header-actions .wp-block-buttons {
+        display: none !important;
+    }
+
+    .mobile-toggle {
+        display: flex !important;
+    }
+}
+
+/* Force hide mobile menu on desktop */
+@media (min-width: 769px) {
+    .mobile-menu {
+        display: none !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.querySelector('.mobile-toggle');
+    const menu = document.querySelector('.mobile-menu');
+
+    if (toggle && menu) {
+        toggle.addEventListener('click', function() {
+            this.classList.toggle('active');
+            menu.classList.toggle('active');
+            document.body.style.overflow = menu.classList.contains('active') ? 'hidden' : '';
+        });
+
+        // Close menu when clicking links
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                toggle.classList.remove('active');
+                menu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+    }
+});
+</script>

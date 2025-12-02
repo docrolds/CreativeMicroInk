@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View our portfolio of permanent makeup transformations">
+    <title>Gallery - CreativeMicroInk</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+
+    <style>
+        /* Simple Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+            aspect-ratio: 1;
+            background: var(--color-secondary-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-placeholder {
+            color: var(--color-text-light);
+            font-size: 0.95rem;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .gallery-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 1rem;
+            font-size: 0.95rem;
+            text-align: center;
+            transform: translateY(100%);
+            transition: transform var(--transition-normal);
+        }
+
+        .gallery-item:hover .gallery-label {
+            transform: translateY(0);
+        }
+
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid var(--color-accent-rose);
+            background: transparent;
+            color: var(--color-accent-rose);
+            border-radius: var(--radius-full);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--color-accent-rose);
+            color: white;
+        }
+
+        .upload-instructions {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: var(--radius-md);
+        }
+
+        @media (max-width: 992px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="page" class="site">
+        <a class="skip-link screen-reader-text" href="#primary">Skip to content</a>
+
+        <!-- Header -->
+        <header id="masthead" class="site-header">
+            <div class="container header-container">
+                <div class="site-branding">
+                    <h1 class="site-title"><a href="index.html" rel="home">CreativeMicroInk</a></h1>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-controls="primary-menu" aria-expanded="false">
+                    <span class="screen-reader-text">Menu</span>
+                    <span class="menu-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </button>
+
+                <nav id="site-navigation" class="main-navigation">
+                    <ul id="primary-menu" class="main-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li class="current-menu-item"><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                    <div class="header-cta">
+                        <a href="booking.html" class="btn btn-primary">Book Now</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main id="primary" class="site-main">
+            <article class="gallery-page">
+
+                <!-- Page Header -->
+                <section class="page-header">
+                    <div class="container">
+                        <h1>Our Portfolio</h1>
+                        <p class="page-subtitle">Explore our gallery of beautiful, natural-looking permanent makeup transformations.</p>
+                    </div>
+                </section>
+
+                <!-- Gallery Section -->
+                <section class="section">
+                    <div class="container">
+
+                        <!-- Upload Instructions -->
+                        <div class="upload-instructions">
+                            <h3 style="margin-top: 0;">📸 How to Add Gallery Photos in WordPress:</h3>
+                            <ol style="margin: 0.75rem 0 0 1.5rem; line-height: 1.8;">
+                                <li><strong>Upload Photos:</strong> Go to WordPress Media Library and upload your before/after photos</li>
+                                <li><strong>Edit Gallery Page:</strong> In WordPress, edit this gallery page</li>
+                                <li><strong>Add Gallery Block:</strong> Add a "Gallery" block and select your uploaded images</li>
+                                <li><strong>Alternative:</strong> Use the "Image" block multiple times or a gallery plugin</li>
+                            </ol>
+                            <p style="margin: 1rem 0 0 0; font-size: 0.9rem; font-style: italic;">The placeholders below will be replaced with your actual photos when you upload them in WordPress.</p>
+                        </div>
+
+                        <!-- Filter Buttons -->
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">All Work</button>
+                            <button class="filter-btn" data-filter="brows">Eyebrows</button>
+                            <button class="filter-btn" data-filter="lips">Lips</button>
+                            <button class="filter-btn" data-filter="other">Other Services</button>
+                        </div>
+
+                        <!-- Gallery Grid -->
+                        <div class="gallery-grid">
+                            <!-- Gallery Item 1 -->
+                            <div class="gallery-item" data-category="brows">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Powder Brows<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Powder Brows</div>
+                            </div>
+
+                            <!-- Gallery Item 2 -->
+                            <div class="gallery-item" data-category="brows">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Microblading<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Microblading (Nano Brows)</div>
+                            </div>
+
+                            <!-- Gallery Item 3 -->
+                            <div class="gallery-item" data-category="lips">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Lip Blushing<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Lip Blushing</div>
+                            </div>
+
+                            <!-- Gallery Item 4 -->
+                            <div class="gallery-item" data-category="brows">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Ombré Brows<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Ombré Brows</div>
+                            </div>
+
+                            <!-- Gallery Item 5 -->
+                            <div class="gallery-item" data-category="brows">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Combo Brows<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Combo Brows</div>
+                            </div>
+
+                            <!-- Gallery Item 6 -->
+                            <div class="gallery-item" data-category="brows">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Microshading<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Microshading</div>
+                            </div>
+
+                            <!-- Gallery Item 7 -->
+                            <div class="gallery-item" data-category="other">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Brow Lamination<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Brow Lamination</div>
+                            </div>
+
+                            <!-- Gallery Item 8 -->
+                            <div class="gallery-item" data-category="other">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Lash Lift & Tint<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Lash Lift & Tint</div>
+                            </div>
+
+                            <!-- Gallery Item 9 -->
+                            <div class="gallery-item" data-category="brows">
+                                <div class="gallery-placeholder">
+                                    <p><strong>Upload Photo</strong></p>
+                                    <p style="font-size: 0.85rem; margin-top: 0.5rem;">Powder Brows<br>Before & After</p>
+                                </div>
+                                <div class="gallery-label">Powder Brows - Client 2</div>
+                            </div>
+
+                            <!-- Add more gallery items as needed -->
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- CTA Section (Bottom Only) -->
+                <section class="section cta-section">
+                    <div class="container">
+                        <h2>Love What You See?</h2>
+                        <p>Book your consultation today and let's create your perfect look.</p>
+                        <a href="booking.html" class="btn btn-primary btn-large">Book Your Appointment</a>
+                    </div>
+                </section>
+
+            </article>
+        </main>
+
+        <!-- Footer -->
+        <footer id="colophon" class="site-footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <h3>CreativeMicroInk</h3>
+                        <p class="footer-text">Professional permanent makeup services</p>
+                        <p class="footer-text">Email: <a href="mailto:Creativemicroink@gmail.com">Creativemicroink@gmail.com</a></p>
+                        <p class="footer-text">Phone: <a href="tel:+17189545524">(718) 954-5524</a></p>
+                    </div>
+
+                    <nav class="footer-navigation">
+                        <ul class="footer-menu">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="booking.html">Booking</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 CreativeMicroInk. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Theme JavaScript -->
+    <script src="../assets/js/theme.js"></script>
+
+    <!-- Simple Gallery Filter Script -->
+    <script>
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.getAttribute('data-filter');
+
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                // Filter gallery items
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'flex';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

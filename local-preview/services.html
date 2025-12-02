@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional permanent makeup services - Powder Brows, Ombré, Microshading, Microblading, Lip Blushing">
+    <title>Our Services - CreativeMicroInk</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+
+    <style>
+        /* Compact Promotion Banner */
+        .compact-promo-banner {
+            background: linear-gradient(135deg, #D4A574 0%, #C8A2A2 100%);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .compact-promo-banner strong {
+            font-weight: 600;
+        }
+
+        .promo-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 0.5rem;
+        }
+
+        .promo-items span {
+            white-space: nowrap;
+        }
+
+        /* Collapsible Section Styles */
+        .collapsible-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .collapsible-header {
+            background: linear-gradient(135deg, var(--color-primary-cream) 0%, var(--color-secondary-gray) 100%);
+            padding: 1.25rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--color-accent-rose);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .collapsible-header:hover {
+            background: linear-gradient(135deg, var(--color-secondary-gray) 0%, var(--color-primary-cream) 100%);
+        }
+
+        .collapsible-header h2 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        .toggle-icon {
+            font-size: 1.5rem;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .collapsible-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .collapsible-content.active {
+            max-height: 5000px;
+            padding-top: 1.5rem;
+        }
+
+        /* Featured Services */
+        .featured-badge {
+            display: inline-block;
+            background: var(--color-accent-rose);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .touch-up-info {
+            background: var(--color-light-gray);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .promo-items {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="page" class="site">
+        <a class="skip-link screen-reader-text" href="#primary">Skip to content</a>
+
+        <!-- Header -->
+        <header id="masthead" class="site-header">
+            <div class="container header-container">
+                <div class="site-branding">
+                    <h1 class="site-title"><a href="index.html" rel="home">CreativeMicroInk</a></h1>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-controls="primary-menu" aria-expanded="false">
+                    <span class="screen-reader-text">Menu</span>
+                    <span class="menu-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </button>
+
+                <nav id="site-navigation" class="main-navigation">
+                    <ul id="primary-menu" class="main-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="current-menu-item"><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                    <div class="header-cta">
+                        <a href="booking.html" class="btn btn-primary">Book Now</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main id="primary" class="site-main">
+            <article class="services-page">
+
+                <!-- Page Header -->
+                <section class="page-header">
+                    <div class="container">
+                        <h1>Our Services</h1>
+                        <p class="page-subtitle">Professional permanent makeup services designed to enhance your natural beauty and save you time every day.</p>
+                    </div>
+                </section>
+
+                <!-- Compact Promotions Banner -->
+                <div class="compact-promo-banner">
+                    <strong>🎉 Grand Opening Specials!</strong>
+                    <div class="promo-items">
+                        <span>Black Friday: Brows + Friend OR Brows + Lips <strong>$400</strong></span>
+                        <span>|</span>
+                        <span>Dec-Jan: Any Brows + Friend OR Brows + Lips <strong>$500</strong></span>
+                        <span>|</span>
+                        <span>Removal Special: 5 Sessions <strong>$500</strong></span>
+                    </div>
+                </div>
+
+                <!-- Featured Services (Always Visible) -->
+                <section class="section">
+                    <div class="container">
+                        <h2 class="section-title" style="text-align: center; margin-bottom: 2rem;">Most Popular Services</h2>
+
+                        <div class="grid-3">
+                            <!-- Powder Brows -->
+                            <div class="service-detail-card">
+                                <span class="featured-badge">MOST POPULAR</span>
+                                <h3>Powder Brows</h3>
+                                <p>Creates a soft, filled-in, makeup-like look for the eyebrows and is suitable for all skin types.</p>
+
+                                <div class="service-pricing">
+                                    <span class="service-price">$380</span>
+                                    <span class="service-duration">Initial Session</span>
+                                </div>
+                                <div class="touch-up-info">
+                                    Touch-up: <strong>$150+</strong>
+                                </div>
+                            </div>
+
+                            <!-- Microblading / Nano Brows -->
+                            <div class="service-detail-card">
+                                <span class="featured-badge">BEST SELLER</span>
+                                <h3>Microblading (Nano Brows)</h3>
+                                <p>Creates thin, hair-like strokes in the skin, filling in sparse or patchy areas to create fuller, more defined eyebrows.</p>
+
+                                <div class="service-pricing">
+                                    <span class="service-price">$450</span>
+                                    <span class="service-duration">Initial Session</span>
+                                </div>
+                                <div class="touch-up-info">
+                                    Touch-up: <strong>$100+</strong>
+                                </div>
+                            </div>
+
+                            <!-- Lip Blushing -->
+                            <div class="service-detail-card">
+                                <span class="featured-badge">TRENDING</span>
+                                <h3>Lip Blushing</h3>
+                                <p>Enhances natural color, shape, and definition. Creates fuller, more symmetrical, and vibrant lips without fillers.</p>
+
+                                <div class="service-pricing">
+                                    <span class="service-price">Starting at $400</span>
+                                    <span class="service-duration">Initial Session</span>
+                                </div>
+                                <div class="touch-up-info">
+                                    Touch-up: <strong>$125</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ALL SERVICES (Collapsible Sections) -->
+                <section class="section" style="background-color: var(--color-secondary-gray); padding-top: 3rem;">
+                    <div class="container">
+                        <h2 class="section-title" style="text-align: center; margin-bottom: 2rem;">All Services</h2>
+
+                        <!-- EYEBROW SERVICES (Collapsible) -->
+                        <div class="collapsible-section">
+                            <div class="collapsible-header" onclick="toggleSection('eyebrow-services')">
+                                <div>
+                                    <h2>Eyebrow Services</h2>
+                                    <p style="margin: 0.25rem 0 0 0; font-size: 0.95rem; opacity: 0.8;">Permanent makeup solutions for perfectly shaped brows</p>
+                                </div>
+                                <span class="toggle-icon" id="eyebrow-services-icon">+</span>
+                            </div>
+                            <div class="collapsible-content" id="eyebrow-services">
+                                <div class="grid-2">
+                                    <!-- Powder Brows -->
+                                    <div class="service-detail-card">
+                                        <h3>Powder Brows</h3>
+                                        <p>Creates a soft, filled-in, makeup-like look for the eyebrows and is suitable for all skin types.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$380</span>
+                                            <span class="service-duration">Initial Session</span>
+                                        </div>
+                                        <div class="touch-up-info">Touch-up: <strong>$150 and up</strong></div>
+                                    </div>
+
+                                    <!-- Ombré Brows -->
+                                    <div class="service-detail-card">
+                                        <h3>Ombré Brows</h3>
+                                        <p>Creates a soft, shaded brow with a gradient effect, going from a lighter color at the front to a darker shade at the tail.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$425</span>
+                                            <span class="service-duration">Initial Session</span>
+                                        </div>
+                                        <div class="touch-up-info">Touch-up: <strong>$100</strong></div>
+                                    </div>
+
+                                    <!-- Microshading -->
+                                    <div class="service-detail-card">
+                                        <h3>Microshading</h3>
+                                        <p>Uses a fine needle to deposit pigment in small dots, creating a soft, powdered, and filled-in look.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$380</span>
+                                            <span class="service-duration">Initial Session</span>
+                                        </div>
+                                        <div class="touch-up-info">Touch-up: <strong>$125</strong></div>
+                                    </div>
+
+                                    <!-- Microblading / Nano Brows -->
+                                    <div class="service-detail-card">
+                                        <h3>Microblading (Nano Brows)</h3>
+                                        <p>Creates thin, hair-like strokes in the skin, filling in sparse or patchy areas to create fuller, more defined eyebrows.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$450</span>
+                                            <span class="service-duration">Initial Session</span>
+                                        </div>
+                                        <div class="touch-up-info">Touch-up: <strong>$100 and up</strong></div>
+                                    </div>
+
+                                    <!-- Combo Brows -->
+                                    <div class="service-detail-card">
+                                        <h3>Combo Brows</h3>
+                                        <p>The best of both worlds, a combination of microblading hair strokes and shading to give a more defined, filled in look.</p>
+                                        <p style="margin-top: 1rem; font-style: italic; color: var(--color-dark-gray); font-size: 0.9rem;"><strong>Recommended for:</strong> Dark, coarse hair</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$450</span>
+                                            <span class="service-duration">Initial Session</span>
+                                        </div>
+                                        <div class="touch-up-info">Touch-up: <strong>$100 and up</strong></div>
+                                    </div>
+
+                                    <!-- Microblading Removal -->
+                                    <div class="service-detail-card">
+                                        <h3>Microblading Removal</h3>
+                                        <p>Corrects faded or miscolored pigment. Over time, microblading pigment can fade or change to unwanted colors like grey, blue, or even red.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$160</span>
+                                            <span class="service-duration">Per Session</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- LIP SERVICES (Collapsible) -->
+                        <div class="collapsible-section">
+                            <div class="collapsible-header" onclick="toggleSection('lip-services')">
+                                <div>
+                                    <h2>Lip Services</h2>
+                                    <p style="margin: 0.25rem 0 0 0; font-size: 0.95rem; opacity: 0.8;">Enhance natural color, shape, and definition</p>
+                                </div>
+                                <span class="toggle-icon" id="lip-services-icon">+</span>
+                            </div>
+                            <div class="collapsible-content" id="lip-services">
+                                <div class="grid-2">
+                                    <div class="service-detail-card">
+                                        <h3>Lip Blushing</h3>
+                                        <p>Enhances natural color, shape, and definition. Creates a subtle, sheer tint, similar to a lip tint or gloss, and is often described as a way to create the illusion of fuller, more symmetrical, and vibrant lips without fillers.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">Starting at $400</span>
+                                            <span class="service-duration">Initial Session</span>
+                                        </div>
+                                        <div class="touch-up-info">Touch-up: <strong>$125</strong></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- OTHER SERVICES (Collapsible) -->
+                        <div class="collapsible-section">
+                            <div class="collapsible-header" onclick="toggleSection('other-services')">
+                                <div>
+                                    <h2>Other Services</h2>
+                                    <p style="margin: 0.25rem 0 0 0; font-size: 0.95rem; opacity: 0.8;">Beauty enhancement services for brows and lashes</p>
+                                </div>
+                                <span class="toggle-icon" id="other-services-icon">+</span>
+                            </div>
+                            <div class="collapsible-content" id="other-services">
+                                <div class="grid-3">
+                                    <div class="service-detail-card">
+                                        <h3>Brow Lamination</h3>
+                                        <p>Sets your natural eyebrow hairs to create a fuller, more defined, and well-groomed look using a chemical solution.</p>
+                                        <p style="margin-top: 1rem; font-style: italic; color: var(--color-dark-gray); font-size: 0.9rem;">Results last 4-6 weeks</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$90</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="service-detail-card">
+                                        <h3>Lash Lift & Tint</h3>
+                                        <p>Uses solutions to curl and lift natural eyelashes while a semi-permanent dye darkens them, creating a fuller look.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$110</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="service-detail-card">
+                                        <h3>Brow Wax</h3>
+                                        <p>Hair removal method that uses warm wax to remove unwanted hair around the eyebrows, creating a precise and defined shape.</p>
+                                        <div class="service-pricing">
+                                            <span class="service-price">$20</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PRE & POST CARE (Collapsible) -->
+                        <div class="collapsible-section">
+                            <div class="collapsible-header" onclick="toggleSection('pre-post-care')">
+                                <div>
+                                    <h2>Pre & Post Care Instructions</h2>
+                                    <p style="margin: 0.25rem 0 0 0; font-size: 0.95rem; opacity: 0.8;">Important guidelines for best results</p>
+                                </div>
+                                <span class="toggle-icon" id="pre-post-care-icon">+</span>
+                            </div>
+                            <div class="collapsible-content" id="pre-post-care">
+                                <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">To achieve the most beautifully natural brows for your face, you will get the absolute best results by prepping for the appointment and following the after care. The eyebrow area must be healthy, strong, non-sensitive, and non-irritated.</p>
+
+                                <div class="grid-3">
+                                    <div class="info-card">
+                                        <h3>1 Month Before</h3>
+                                        <ul>
+                                            <li>No Botox or any fillers (4 weeks prior)</li>
+                                            <li>No Retinoid products</li>
+                                            <li>No Facials (2 weeks prior)</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="info-card">
+                                        <h3>1 Week Before</h3>
+                                        <ul>
+                                            <li>No Tinting, Waxing or Electrolysis</li>
+                                            <li>No Tanning or intense Sun Exposure</li>
+                                            <li>No Vitamin E or Fish Oil Supplements</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="info-card">
+                                        <h3>24 Hours Before</h3>
+                                        <p style="font-weight: 600; color: var(--color-accent-rose); margin-bottom: 1rem;">To Prevent Bleeding & Poor Color Deposit:</p>
+                                        <ul>
+                                            <li>No Alcohol</li>
+                                            <li>No Caffeine (including coffee)</li>
+                                            <li>No Excessive Sweating or working out</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CTA Section (Bottom Only) -->
+                <section class="section cta-section">
+                    <div class="container">
+                        <h2>Ready to Book Your Service?</h2>
+                        <p>Schedule your consultation today and take the first step toward effortless beauty.</p>
+                        <a href="booking.html" class="btn btn-primary btn-large">Book Your Appointment</a>
+                    </div>
+                </section>
+
+            </article>
+        </main>
+
+        <!-- Footer -->
+        <footer id="colophon" class="site-footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <h3>CreativeMicroInk</h3>
+                        <p class="footer-text">Professional permanent makeup services</p>
+                        <p class="footer-text">Email: <a href="mailto:Creativemicroink@gmail.com">Creativemicroink@gmail.com</a></p>
+                        <p class="footer-text">Phone: <a href="tel:+17189545524">(718) 954-5524</a></p>
+                    </div>
+
+                    <nav class="footer-navigation">
+                        <ul class="footer-menu">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="booking.html">Booking</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 CreativeMicroInk. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Theme JavaScript -->
+    <script src="../assets/js/theme.js"></script>
+
+    <!-- Collapsible Sections Script -->
+    <script>
+        function toggleSection(sectionId) {
+            const content = document.getElementById(sectionId);
+            const icon = document.getElementById(sectionId + '-icon');
+
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                icon.textContent = '+';
+            } else {
+                content.classList.add('active');
+                icon.textContent = '−';
+            }
+        }
+    </script>
+</body>
+</html>

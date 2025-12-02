@@ -1,0 +1,39 @@
+{
+    "key": "group_6660c1a2b3d4e",
+    "title": "Theme Settings",
+    "fields": [
+        {
+            "key": "field_6660c1a2b4e5f",
+            "label": "Footer Email",
+            "name": "footer_email",
+            "type": "email",
+            "instructions": "The email address displayed in the site footer.",
+            "placeholder": "info@creativemicroink.com"
+        },
+        {
+            "key": "field_6660c1a2b5f6g",
+            "label": "Footer Phone Number",
+            "name": "footer_phone_number",
+            "type": "text",
+            "instructions": "The phone number displayed in the site footer.",
+            "placeholder": "(555) 123-4567"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-general-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Global settings for the theme."
+}

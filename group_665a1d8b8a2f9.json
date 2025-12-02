@@ -1,0 +1,64 @@
+{
+    "key": "group_665a1d8b8a2f9",
+    "title": "Booking Page Settings",
+    "fields": [
+        {
+            "key": "field_665a1d8b96131",
+            "label": "Booking Widget Code",
+            "name": "booking_widget_code",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Paste the HTML embed code from your Square Appointments dashboard here.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 8,
+            "placeholder": "<script ...><\/script>",
+            "new_lines": ""
+        },
+        {
+            "key": "field_665a1dd396132",
+            "label": "Phone Number",
+            "name": "phone_number",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "The phone number to display for booking by phone.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "(555) 123-4567",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-booking.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0
+}

@@ -1,0 +1,167 @@
+═══════════════════════════════════════════════════════
+  CREATIVE MICRO INK - PAGE CREATION CHECKLIST
+═══════════════════════════════════════════════════════
+
+CRITICAL: You MUST create these 7 pages in WordPress with the
+EXACT slugs listed below. Otherwise you'll get 404 errors!
+
+═══════════════════════════════════════════════════════
+
+□ STEP 1: UPLOAD & ACTIVATE THEME
+  - Zip the "Creative Micro Inc" folder
+  - Upload to WordPress (Appearance → Themes → Add New)
+  - Activate the theme
+
+═══════════════════════════════════════════════════════
+
+□ STEP 2: CREATE THESE 7 PAGES
+
+Page 1: HOME
+  □ Go to: Pages → Add New
+  □ Title: Home
+  □ Slug: (any - will be set as homepage)
+  □ Content: LEAVE EMPTY (template has it all)
+  □ Status: Publish
+  □ Template: front-page.html (automatic)
+
+Page 2: SERVICES
+  □ Go to: Pages → Add New
+  □ Title: Services
+  □ Slug: services (must be exactly this!)
+  □ Content: LEAVE EMPTY
+  □ Status: Publish
+  □ Template: page-services.html (automatic)
+
+Page 3: GALLERY
+  □ Go to: Pages → Add New
+  □ Title: Gallery
+  □ Slug: gallery (must be exactly this!)
+  □ Content: LEAVE EMPTY
+  □ Status: Publish
+  □ Template: page-gallery.html (automatic)
+
+Page 4: ABOUT
+  □ Go to: Pages → Add New
+  □ Title: About
+  □ Slug: about (must be exactly this!)
+  □ Content: LEAVE EMPTY
+  □ Status: Publish
+  □ Template: page-about.html (automatic)
+
+Page 5: CONTACT
+  □ Go to: Pages → Add New
+  □ Title: Contact
+  □ Slug: contact (must be exactly this!)
+  □ Content: LEAVE EMPTY
+  □ Status: Publish
+  □ Template: page-contact.html (automatic)
+
+Page 6: BOOKING PAGE
+  □ Go to: Pages → Add New
+  □ Title: Book Appointment
+  □ Slug: booking-page (WITH HYPHEN - must be exactly this!)
+  □ Content: LEAVE EMPTY
+  □ Status: Publish
+  □ Template: page-booking.html (automatic)
+
+Page 7: PRIVACY POLICY
+  □ Go to: Pages → Add New
+  □ Title: Privacy Policy
+  □ Slug: privacy-policy (WITH HYPHEN - must be exactly this!)
+  □ Content: LEAVE EMPTY
+  □ Status: Publish
+  □ Template: page-privacy-policy.html (automatic)
+
+═══════════════════════════════════════════════════════
+
+□ STEP 3: SET HOMEPAGE
+  □ Go to: Settings → Reading
+  □ Select: "A static page"
+  □ Homepage: Choose "Home"
+  □ Posts page: Leave as "— Select —"
+  □ Click: Save Changes
+
+═══════════════════════════════════════════════════════
+
+□ STEP 4: SET PERMALINKS
+  □ Go to: Settings → Permalinks
+  □ Select: "Post name"
+  □ Click: Save Changes
+
+═══════════════════════════════════════════════════════
+
+□ STEP 5: TEST ALL LINKS
+
+Navigation Links:
+  □ Home → Should work
+  □ Services → Should work (NOT 404!)
+  □ Gallery → Should work (NOT 404!)
+  □ About → Should work (NOT 404!)
+  □ Contact → Should work (NOT 404!)
+
+Buttons:
+  □ "Book Now" button → Should go to /booking-page/ (NOT 404!)
+  □ "Book Your Consultation" → Should go to /booking-page/
+  □ Individual service "Book Now" → Should open Square widget
+
+Mobile:
+  □ Hamburger menu opens
+  □ Mobile navigation works
+  □ No duplicate navigation bars
+  □ Contact info shows in mobile menu
+
+Functionality:
+  □ Square booking widget loads on booking page
+  □ Contact form submits
+  □ Footer copyright year shows current year
+
+═══════════════════════════════════════════════════════
+
+IF YOU GET 404 ERRORS:
+
+1. VERIFY PAGE SLUGS
+   - Go to: Pages → All Pages
+   - Click: Quick Edit on each page
+   - CHECK: Slug is exactly as listed above
+   - Common mistakes:
+     * "booking" instead of "booking-page"
+     * "privacy" instead of "privacy-policy"
+     * Uppercase letters (should be lowercase)
+     * Extra spaces or characters
+
+2. RE-SAVE PERMALINKS
+   - Go to: Settings → Permalinks
+   - Click: Save Changes (even if nothing changed)
+   - This flushes WordPress rewrite rules
+
+3. CHECK PAGE STATUS
+   - All pages must be "Published" not "Draft"
+
+4. CLEAR CACHE
+   - Clear browser cache
+   - Clear any WordPress caching plugins
+
+═══════════════════════════════════════════════════════
+
+YOUR FINAL URL STRUCTURE:
+
+https://yoursite.com/                  → Home
+https://yoursite.com/services/         → Services
+https://yoursite.com/gallery/          → Gallery
+https://yoursite.com/about/            → About
+https://yoursite.com/contact/          → Contact
+https://yoursite.com/booking-page/     → Booking
+https://yoursite.com/privacy-policy/   → Privacy
+
+═══════════════════════════════════════════════════════
+
+CONTACT FORM INFO:
+- Sends to: Creativemicroink@gmail.com
+- Check spam folder for test submissions
+
+SQUARE BOOKING INFO:
+- Merchant: mqg2qbsbetp3qk
+- Location: LNT7960JWJJ0Z
+- All 13 services pre-configured
+
+═══════════════════════════════════════════════════════
